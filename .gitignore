@@ -1,0 +1,32 @@
+# =========================
+# 1. PYTHON VE YAPAY ZEKA 
+# =========================
+# YOLOv8 Model Ağırlıkları (Çok büyük oldukları için GitHub'a atılmaz)
+*.pt
+*.weights
+
+# Python önbellek ve sanal ortam dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# =========================
+# 2. C# (.NET) BACKEND 
+# =========================
+# Visual Studio derleme klasörleri (Her bilgisayarda yeniden oluşur)
+[Bb]in/
+[Oo]bj/
+
+# Kullanıcıya özel ayar dosyaları
+*.user
+*.suo
+.vs/
+
+# =========================
+# 3. İŞLETİM SİSTEMİ ÇÖPLERİ
+# =========================
+.DS_Store
+Thumbs.db
